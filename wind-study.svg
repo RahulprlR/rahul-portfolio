@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 510" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <style>
+      .rotor { transform-origin: 0 0; animation: spin 12s linear infinite; }
+      @keyframes spin { to { transform: rotate(360deg); } }
+      @media (prefers-reduced-motion: reduce) { .rotor { animation: none; } }
+    </style>
+    <linearGradient id="sky" x2=".85" y2="1"><stop stop-color="#102d39"/><stop offset=".55" stop-color="#245460"/><stop offset="1" stop-color="#43837f"/></linearGradient>
+    <linearGradient id="hill" x2=".8" y2="1"><stop stop-color="#3a716e"/><stop offset="1" stop-color="#143840"/></linearGradient>
+    <linearGradient id="metal"><stop stop-color="#83b5b4"/><stop offset=".45" stop-color="#e0eeea"/><stop offset="1" stop-color="#72a4a5"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" fill="none" stroke="#a6d6d0" stroke-opacity=".14" stroke-width="1"/></pattern>
+    <g id="turbine">
+      <path d="M-5 0 -12 190 9 190 3 0Z" fill="url(#metal)" stroke="#8bb4b2" stroke-width="1"/>
+      <path d="M-5 0 -7 190" stroke="#eff8ef" stroke-opacity=".65"/>
+      <path d="M-4-5 12-6 18-2 17 3 3 5Z" fill="#9dbfbb" stroke="#d6e8df" stroke-width="1"/>
+      <g class="rotor" fill="url(#metal)" stroke="#c5ded5" stroke-width=".8" stroke-linejoin="round">
+        <path d="M-3-3 Q-8-18 -6-34 L2-86 Q4-91 4-84 L5-28 2-5Z"/>
+        <path d="M-3-3 Q-8-18 -6-34 L2-86 Q4-91 4-84 L5-28 2-5Z" transform="rotate(120)"/>
+        <path d="M-3-3 Q-8-18 -6-34 L2-86 Q4-91 4-84 L5-28 2-5Z" transform="rotate(240)"/>
+      </g>
+      <circle r="6" fill="#d1e4dc" stroke="#6f9b99" stroke-width="1.2"/><circle r="2" fill="#668f90"/>
+    </g>
+  </defs>
+  <path fill="url(#sky)" d="M0 0h720v510H0z"/>
+  <path fill="url(#grid)" d="M0 0h720v510H0z"/>
+  <g fill="none" stroke="#b5ddd3" stroke-opacity=".26">
+    <circle cx="500" cy="166" r="105" stroke-dasharray="3 6"/><circle cx="500" cy="166" r="119" stroke-opacity=".13"/>
+    <path d="M370 166h260M500 40v252" stroke-dasharray="5 7"/>
+    <path d="M-20 115 Q150 69 285 101 T590 86 T760 64M-20 127 Q150 81 285 113 T590 98 T760 76M-20 139 Q150 93 285 125 T590 110 T760 88"/>
+  </g>
+  <path d="M0 315 Q65 270 130 288 T255 284 Q323 245 387 268 T512 266 Q613 221 720 254 V510H0Z" fill="#376568"/>
+  <path d="M0 337 Q85 298 171 315 T331 300 Q414 269 496 298 T720 279 V510H0Z" fill="url(#hill)"/>
+  <g opacity=".75"><use href="#turbine" transform="translate(109 229) scale(.44) rotate(-4)"/><use href="#turbine" transform="translate(251 213) scale(.60) rotate(5)"/></g>
+  <path d="M0 376 Q93 329 182 349 T359 346 Q448 309 534 322 T720 304 V510H0Z" fill="#204b50"/>
+  <g fill="none" stroke="#94c1b3" stroke-opacity=".31" stroke-width="1.2">
+    <path d="M-30 392 Q72 340 178 364 T358 361 Q452 326 538 339 T750 312"/>
+    <path d="M-30 404 Q72 352 178 376 T358 373 Q452 338 538 351 T750 324"/>
+    <path d="M-30 416 Q72 364 178 388 T358 385 Q452 350 538 363 T750 336"/>
+    <path d="M-30 428 Q72 376 178 400 T358 397 Q452 362 538 375 T750 348"/>
+    <path d="M-30 440 Q72 388 178 412 T358 409 Q452 374 538 387 T750 360"/>
+  </g>
+  <use href="#turbine" transform="translate(500 166) scale(1.08) rotate(-5)"/>
+  <path d="M0 440 Q107 396 221 420 T414 409 Q562 368 720 390 V510H0Z" fill="#163b43"/>
+  <g fill="none" stroke="#78a69d" stroke-opacity=".34" stroke-width="1.2">
+    <path d="M-25 457 Q107 409 221 433 T414 422 Q562 381 745 404"/>
+    <path d="M-25 470 Q107 422 221 446 T414 435 Q562 394 745 417"/>
+    <path d="M-25 483 Q107 435 221 459 T414 448 Q562 407 745 430"/>
+    <path d="M-25 496 Q107 448 221 472 T414 461 Q562 420 745 443"/>
+    <path d="M-25 509 Q107 461 221 485 T414 474 Q562 433 745 456"/>
+  </g>
+  <g fill="none" stroke="#b9dfd5" stroke-width="1.5" stroke-opacity=".7"><path d="M23 42V23h19M678 23h19v19M23 467v19h19M678 486h19v-19"/></g>
+  <g fill="#cae2d9" opacity=".65" font-family="monospace" font-size="10" letter-spacing="2"><text x="38" y="48">WIND / STUDY</text></g>
+</svg>
