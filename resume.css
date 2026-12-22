@@ -1,0 +1,29 @@
+* { box-sizing: border-box; }
+body { margin: 0; background: #101d27; color: #182c35; font-family: "Segoe UI", Arial, sans-serif; line-height: 1.5; }
+.resume-wrap { max-width: 850px; margin: 0 auto; padding: 24px; }
+.resume-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
+.resume-actions a, .resume-actions button { font: inherit; font-size: 14px; text-decoration: none; border: 1px solid #49616b; background: transparent; color: #e5f1f0; padding: 9px 14px; border-radius: 8px; cursor: pointer; }
+.resume-actions .download { background: #55dac6; color: #102720; border-color: #55dac6; font-weight: 600; }
+.resume { background: #fff; padding: clamp(24px, 6vw, 58px); border-radius: 12px; }
+.resume header { border-bottom: 2px solid #18796e; padding-bottom: 18px; }
+h1, h2, h3, p { margin: 0; }
+.label, h2 { color: #18796e; text-transform: uppercase; letter-spacing: .12em; font-size: 12px; font-weight: 700; }
+h1 { font-size: 46px; line-height: 1.15; letter-spacing: -.055em; margin: 5px 0; }
+.subtitle { font-size: 21px; font-weight: 600; }
+.contacts { font-size: 14px; color: #485d66; margin-top: 10px; overflow-wrap: anywhere; }
+.resume a { color: #146e65; }
+section { margin-top: 22px; }
+h2 { border-bottom: 1px solid #d7e2de; padding-bottom: 5px; margin-bottom: 9px; }
+h3 { font-size: 16px; margin-top: 9px; }
+section p { font-size: 14px; color: #354a53; margin-top: 3px; }
+@page { size: A4; margin: 15mm; }
+@media print {
+  body { background: white; }
+  .resume-wrap, .resume { padding: 0; margin: 0; max-width: none; }
+  .resume-actions { display: none; }
+  .resume { border-radius: 0; }
+  section { break-inside: avoid; margin-top: 15px; }
+  h1 { font-size: 36px; }
+  section p, .contacts { font-size: 11pt; }
+  h3 { font-size: 12pt; }
+}

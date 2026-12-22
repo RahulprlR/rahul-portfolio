@@ -1,0 +1,112 @@
+/* Dark engineering theme. Loaded after styles.css. */
+:root {
+  color-scheme: dark;
+  --paper: #0b141d;
+  --ink: #e8f2f4;
+  --muted: #a4b8c3;
+  --teal: #55dac6;
+  --line: #283d4a;
+  --dark: #10232e;
+}
+body {
+  background: radial-gradient(ellipse at 85% 0%, #16313d 0, transparent 36rem), var(--paper);
+}
+.header { background: rgba(11,20,29,.88); }
+.brand-mark { background: #183642; border: 1px solid #37616a; }
+.nav-contact { background: #142832; }
+.hero-art { border: 1px solid #34505b; box-shadow: 0 18px 65px #0005; }
+.hero-art figcaption { background: linear-gradient(transparent, #0a202ce8); }
+.primary { color: #09221f; background: var(--teal); }
+.primary:hover { background: #83e8d8; }
+.secondary:hover { background: #20343f; }
+.secondary { border-color: var(--line); }
+.experience-card, .edu-card, .skill-card, .timeline-entry, .system-panel {
+  background: #12222e;
+  border-color: var(--line);
+}
+.experience-icon { background: #1b3c43; }
+.skills-section { background: #0e1b25; }
+.skill-card, .edu-card { box-shadow: 0 8px 28px #0002; }
+.contact-section { background: #102630; border-top: 1px solid var(--line); }
+.contact-links a { border-color: var(--line); }
+.section-intro { color: var(--muted); max-width: 650px; margin-top: 12px; }
+.timeline {
+  display: grid;
+  gap: 14px;
+  border-left: 1px solid #38616a;
+  padding-left: 26px;
+  margin-left: 6px;
+}
+.timeline > article { position: relative; }
+.timeline > article::before {
+  content: "";
+  position: absolute;
+  left: -32px;
+  top: 30px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--teal);
+  box-shadow: 0 0 0 4px var(--paper);
+}
+.timeline-entry { border: 1px solid var(--line); border-radius: var(--radius); padding: 22px 30px; }
+.timeline-entry h3 { font-size: 21px; letter-spacing: -.035em; margin: 4px 0; }
+.timeline-entry p { color: var(--muted); }
+.system-section { border-block: 1px solid var(--line); background: #0e1b25; }
+.system-panel {
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: clamp(18px, 3vw, 34px);
+  background-image: linear-gradient(#28404b45 1px, transparent 1px), linear-gradient(90deg, #28404b45 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+.system-diagram { display: grid; grid-template-columns: repeat(4, 1fr); gap: 25px; }
+.component {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 78px;
+  padding: 12px;
+  border: 1px solid #36505e;
+  border-radius: 12px;
+  background: #152b38;
+  color: var(--ink);
+  cursor: pointer;
+  font-weight: 600;
+}
+.component:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  width: 25px;
+  height: 2px;
+  background: #42606c;
+  left: 100%;
+  top: 50%;
+}
+.component svg { width: 34px; height: 34px; fill: none; stroke: var(--muted); stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; }
+.component:hover, .component.active { border-color: var(--teal); background: #173b40; }
+.component.active svg { stroke: var(--teal); }
+.component-detail { margin-top: 20px; padding: 18px 20px; border-left: 3px solid var(--teal); background: #10222e; border-radius: 0 10px 10px 0; }
+.component-detail h3 { font-size: 23px; margin: 3px 0 5px; }
+.component-detail p:last-child { color: var(--muted); }
+.diagram-note { margin-top: 14px; color: var(--muted); font-size: 12px; }
+.skill-grid { align-items: start; }
+.skill-card summary { list-style: none; cursor: pointer; }
+.skill-card summary::-webkit-details-marker { display: none; }
+.skill-card summary:focus-visible { outline: 2px solid var(--teal); outline-offset: 6px; border-radius: 4px; }
+.expand-hint { color: var(--teal); font-size: 12px; font-weight: 600; }
+.expand-hint::after { content: " +"; }
+.skill-card[open] .expand-hint::after { content: " −"; }
+@media (max-width: 900px) {
+  .component { flex-direction: column; gap: 4px; }
+}
+@media (max-width: 700px) {
+  .system-diagram { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .component { flex-direction: row; min-height: 64px; font-size: 13px; }
+  .component:not(:last-child)::after { display: none; }
+  .timeline { padding-left: 18px; }
+  .timeline > article::before { left: -24px; }
+  .timeline-entry { padding: 18px; }
+}
